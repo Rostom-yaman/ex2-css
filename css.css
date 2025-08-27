@@ -1,0 +1,102 @@
+nav{
+  display: flex;  
+  justify-content: space-around;
+   width: 100vw;
+   background-color: aqua;
+   align-items: center;
+   border-radius: 0px 0px 40px 40px;
+   
+}
+ul{
+    display: flex;
+    align-items: center;
+   width: 40vw;
+   justify-content: space-around;
+list-style: none;
+flex-direction: row;
+
+}
+.sign{
+    display: flex;
+    background-color: red;
+    height: 40px;
+    width: 100px;
+    border-radius: 20px;
+    align-items: center;
+padding-left: 30px;
+    
+}
+.p1{
+    background-color: aqua;
+    margin-top: -17px;
+    width: 100vw;
+    height: 700px;
+    display: flex;
+    border-radius: 0px 0px 100px 100px;
+}
+.search{
+    width: 300px;
+    height: 40px;
+    border-radius: 20px;
+   border: none;
+  
+}
+.pg{
+    width: 50vw;
+    padding-top: 200px;
+    padding-left: 100px;
+}
+.bar{
+    display: flex;
+    position: relative;
+}
+.tag{
+    display: flex;
+      width: 150px;
+    height: 40px;
+    border-radius: 20px;
+   border: none;
+   background-color: red;
+   align-items: center;
+   padding-left: 40px;
+   color: white;
+   position: absolute;
+   top: -15px;
+   left:200px
+}
+.a{
+    margin: 100px;
+    margin-left: 100px;
+    border-radius: 20px;
+ 
+   
+}
+.q{
+    position: relative;
+}
+.price{
+    background-color: blue;
+width: 75px;
+    font-size: 30px;
+    border-radius: 50px;
+    text-align: center;
+   position: absolute;
+   right: 120px;
+   top: 100px;
+   color: white;
+   
+}
+.discount{
+    display: flex;
+       background-color: red;
+width: 80px;
+height: 80px;
+    font-size: 30px;
+    border-radius: 50%;
+    align-items: center;
+    padding-left: 10px;
+   position: absolute;
+   color: white;
+   left: 70px;
+   bottom: 40px;
+}
